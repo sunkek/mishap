@@ -9,6 +9,11 @@ mishap uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased](https://github.com/sunkek/mishap/compare/v1.2.0...HEAD)
 
+### Documentation
+
+* A package overview for pkg.go.dev, and "Why mishap" and "Related"
+  sections in the README.
+
 ---
 
 ## [1.2.0](https://github.com/sunkek/mishap/compare/v1.1.0...v1.2.0) — 2026-09-03

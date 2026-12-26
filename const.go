@@ -8,6 +8,7 @@ package mishap
 // use [New] or [Wrap] to produce a proper *Err value.
 type Code string
 
+// Error returns the code itself, so a Code can be the target of [errors.Is].
 func (c Code) Error() string { return string(c) }
 
 const (

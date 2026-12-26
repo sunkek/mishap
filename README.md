@@ -16,6 +16,31 @@ go get github.com/sunkek/mishap
 
 ---
 
+## Why mishap
+
+Sentinel errors work until a handler has to turn any error from three layers
+down into the right HTTP or gRPC status. Then the choice is usually string
+matching, a growing list of `errors.Is` checks against package variables, or a
+large error framework. mishap is the small option in between:
+
+- **One code per error, inherited through wrapping.** A `NOT_FOUND` from the
+  repository is still `NOT_FOUND` after the service and handler wrap it, including
+  through `fmt.Errorf("%w", ...)`.
+- **Standard library matching.** `errors.Is(err, mishap.CodeNotFound)` works
+  anywhere in the chain; there is no new matching API to learn.
+- **Nothing else.** No stack traces, no metadata maps, no dependencies. If you need
+  those, `cockroachdb/errors` or `samber/oops` are better fits.
+
+---
+
+## Related
+
+mishap is used by [samsara-template](https://github.com/sunkek/samsara-template),
+a Go service scaffold built on [samsara](https://github.com/sunkek/samsara), a
+lifecycle runtime for Go services.
+
+---
+
 ## Core concept
 
 Every error carries a **Code** — a typed string you can match with `errors.Is`:
