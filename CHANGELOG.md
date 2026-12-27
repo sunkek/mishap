@@ -7,7 +7,11 @@ mishap uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
-## [Unreleased](https://github.com/sunkek/mishap/compare/v1.2.0...HEAD)
+## [Unreleased](https://github.com/sunkek/mishap/compare/v1.2.1...HEAD)
+
+---
+
+## [1.2.1](https://github.com/sunkek/mishap/compare/v1.2.0...v1.2.1) — 2026-12-27
 
 ### Documentation
 
